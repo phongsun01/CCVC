@@ -72,6 +72,7 @@ CCVC/
 │   ├── congchuc_editor.py                 # Hiệu đính, chuẩn hóa văn phong và chính tả
 │   ├── congchuc_vbdi_scrape.py            # Đồng bộ văn bản đi từ cổng
 │   ├── congchuc_vbdi_search.py            # Tìm kiếm văn bản đi theo từ khóa
+│   ├── congchuc_vbdi_nhap.py              # Nhập văn bản dự thảo (VB đi) tự động lên cổng (tabid 1119)
 │   ├── lock_playwright.py                 # Context manager khóa tập trung điều phối Playwright
 │   ├── fix_state.py                       # Tiện ích sửa lỗi và đồng bộ state file
 │   └── inspect_*.py                       # Các công cụ kiểm tra DOM, quy trình, tài khoản đơn vị
@@ -108,6 +109,7 @@ CCVC/
 | `/cc duthao <số>` | Soạn thảo dự thảo | Tạo văn bản trả lời chuẩn Nghị định 30/2020/NĐ-CP |
 | `/cc hieudinh <số>` | Hiệu đính văn bản | Soát lỗi chính tả, tối ưu hóa văn phong công vụ |
 | `/cc vbdi <từ khóa>` | Tìm văn bản đi | Tra cứu văn bản phát hành theo số hiệu, trích yếu |
+| `/cc vbdi-nhap <file>` | Nhập văn bản dự thảo | Chuyển `.docx` $\to$ `.pdf`, điền form `tabid=1119` (mặc định xem trước, `--save` để ghi thật) |
 | `/cc theodoi <số>` | Theo dõi văn bản đi | Đăng ký nhận thông báo khi văn bản đi được phát hành |
 | `/cc help` | Hướng dẫn sử dụng | Hiển thị bảng trợ giúp lệnh nhanh |
 
